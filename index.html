@@ -556,11 +556,6 @@ const tripData = [
     "dayLabel": "שבת",
     "dateDisplay": "27.2",
     "weather": null,
-    "variants": [
-      {
-        "id": "aroma",
-        "label": "⭐ Aroma",
-        "note": "ערב המישלן ב־Aroma: נוף לקולוסיאום ותפריט צמחוני. לבדוק מקום בשתיהן ולהשאיר אחת.",
         "toHome": [
           { "mode": "uber", "text": "הליכה או מונית מ־Via Labicana למלון", "icon": "fa-car", "duration": "25 ד׳ ברגל", "detail": "כ־1.9 ק״מ, הערכה" }
         ],
@@ -655,18 +650,7 @@ const tripData = [
             "mapQuery": "Aroma Palazzo Manfredi Via Labicana 125 Rome",
             "description": "💑 <strong>רגע רומנטי:</strong> ארוחת טעימות על גג Palazzo Manfredi — והקולוסיאום המואר ממש מולכם.<br><br>🎓 <strong>למה Aroma:</strong><br>• כוכב מישלן במדריך 2027.<br>• לפי מישלן: ארבעה תפריטי טעימות, <strong>אחד מהם צמחוני</strong>, ואפשר גם להזמין מנות בודדות — הכי קל להתאים לכם.<br>• המרפסת סגורה ומקורה כל השנה — מתאים גם לפברואר.<br><br>✅ <strong>מה מתאים לכם:</strong><br>• התפריט הצמחוני הוא חלבי (גבינות, קפיר) — בלי בשר, אז אין בעיה של בשר וחלב.<br>• בתפריט הצמחוני (גרסת קיץ 2026) יש שתי מנות לבחירה מתפריטים אחרים — לבחור צמחוני או דג עם קשקשים מבושל. לא בשר, לא פירות ים, לא קוויאר.<br>• לשלוח מראש את נוסח הבקשה מלשונית ״מידע״.<br><br>השף Giuseppe Di Iorio: קלאסיקות רומיות, השפעות מקמפניה ומנות עכשוויות.<br><br>🕐 ערב מ־19:30 לפי האתר הרשמי (ב־Tripadvisor 19:00); פתוח בערב שבת.<br>💰 לפי מקורות לא רשמיים (קיץ 2026): צמחוני {{eur:190}}, דגים {{eur:230}} לאדם; התאמת יינות לצמחוני {{eur:120}}. תפריטים ומחירים מתחלפים בעונה, לאשר בהזמנה לפברואר.<br>🎫 הזמנה דרך TheFork. הכרטיס לא מחויב בהזמנה. ביטול או שינוי חינם עד 24 שעות לפני; אחרי זה או באי־הגעה המסעדה רשאית לחייב {{eur:380}} (לפי תנאי ההזמנה באתר).<br>☎ +39 06 9761 5109<br>📍 Via Labicana 125, ליד הקולוסיאום, כ־1.9 ק״מ מהמלון (כ־25 דקות הליכה, הערכה).<br><br>🚇 <strong>חזרה למלון:</strong> הליכה, או מונית אם תהיו עייפים. מטרו: Colosseo ← Termini ← Barberini, בליל שבת עד כ־01:30 (ייתכנו עבודות; לבדוק ב־ATAC).<br><br>⚠️ <strong>קוד לבוש:</strong> smart casual. לגברים: מכנסיים ארוכים וחולצה עם צווארון, בלי מכנסיים קצרים, בגדי ספורט או נעליים פתוחות (האתר הרשמי)."
           }
-        ]
-      },
-      {
-        "id": "orma",
-        "label": "⭐⭐ Orma Roma",
-        "note": "ערב המישלן ב־Orma Roma: שני כוכבים, הכי חזקה באוכל, צריך תיאום תפריט מראש. לבדוק מקום בשתיהן ולהשאיר אחת.",
-        "toHome": [
-          { "mode": "walk", "text": "הליכה מ־Via Boncompagni למלון", "icon": "fa-person-walking", "duration": "15 ד׳", "detail": "הערכה" }
         ],
-        "activities": []      // filled below: same day as Aroma, different dinner
-      }
-    ],
     "fromHome": [
       {
         "mode": "uber",
@@ -708,24 +692,6 @@ const tripData = [
     ]
   }
 ];
-// Saturday: both Michelin options share the whole day; only the dinner differs.
-(function () {
-  const sat = tripData.find((d) => d.id === "day3");
-  const shared = sat.variants[0].activities.slice(0, -1);
-  sat.variants[1].activities = [...shared, {
-    "id": "d3-dinner-orma",
-        "bookUrl": "https://ormaroma.plateform.app/welcome",
-    "time": "20:00",
-    "title": "ערב מישלן — Orma Roma",
-    "category": "ארוחה",
-    "card": true,
-    "icon": "fa-star",
-    "images": [],
-    "locked": false,
-    "mapQuery": "Orma Roma Via Boncompagni 31",
-    "description": "💑 <strong>רגע רומנטי:</strong> המסעדה הכי ״חמה״ ברומא השנה — ומישלן מתייג אותה כרומנטית.<br><br>🎓 <strong>למה Orma:</strong><br>• <strong>עלתה לשני כוכבים במדריך מישלן 2027</strong> (פורסם ב־12.11.2026).<br>• השף Roy Caceres — מטבח אישי שמשלב קולומביה ואיטליה; מישלן מדגיש את הירקות מהגינות של המסעדה.<br>• כ־15 דקות הליכה מהמלון, ליד Via Veneto.<br><br>⚠️ <strong>חובה לתאם מראש:</strong><br>• שני תפריטי הטעימות מוגשים <strong>לכל השולחן</strong> — שניכם מקבלים אותו תפריט.<br>• בתפריטים הנוכחיים (נובמבר 2026) יש צדפות, קיפודי ים, קוויאר, בוטרגה, כבש ובקר.<br>• לא מצאתי בהם תפריט צמחוני או הצהרה על התאמה לתזונה — לשלוח במייל את נוסח הבקשה מלשונית ״מידע״ ולבקש גרסת דגים וירקות.<br><br>🕐 ערב ג׳–ש׳ 19:30–22:00; סגור בראשון ובשני (מישלן).<br>💰 Tracce Indelebili {{eur:182}} לאדם (יינות {{eur:150}}) · Tracce Correnti {{eur:222}} לאדם (יינות {{eur:180}}).<br>🎫 ormaroma.plateform.app · info@ormaroma.it — אחרי הכוכב השני מתמלא מהר.<br>☎ +39 06 854 3182<br>📍 Via Boncompagni 31.<br><br>💡 קוד לבוש: לא מצאתי — ללבוש בגדי ערב."
-  }];
-})();
 
 /* ---------------------------------------------------------------- */
 /*  ROUTES between consecutive activities: "fromId→toId"            */
@@ -777,9 +743,6 @@ const routeData = {
   "d3-a5→d3-dinner-aroma": [
     { "mode": "uber", "text": "מונית ל־Via Labicana, ליד הקולוסיאום", "icon": "fa-car", "duration": "15 ד׳", "detail": "הערכה" }
   ],
-  "d3-a5→d3-dinner-orma": [
-    { "mode": "walk", "text": "הליכה ל־Via Boncompagni", "icon": "fa-person-walking", "duration": "15 ד׳", "detail": "~1.2 ק״מ" }
-  ],
   "d4-a1→d4-a2": [
     { "mode": "uber", "text": "מונית לשדה Fiumicino", "icon": "fa-car", "duration": "45 ד׳", "detail": "{{eur:55}} מחיר קבוע" }
   ]
@@ -798,17 +761,7 @@ const vaultData = [
     "icon": "fa-star",
     "images": [],
     "mapQuery": "Aroma Palazzo Manfredi Via Labicana 125 Rome",
-    "description": "אפשרות א׳ לערב המישלן של שבת. כוכב מישלן 2027, בקומה העליונה של Palazzo Manfredi.<br><br>✅ <strong>מה מתאים לכם:</strong> תפריט טעימות צמחוני (חלבי), ואפשר גם להזמין מנות בודדות — דג עם קשקשים, מבושל.<br><br>🕐 ערב מ־19:30.<br>💰 צמחוני {{eur:190}} / דגים {{eur:230}} לאדם (מקורות לא רשמיים, קיץ 2026).<br>🎫 TheFork: ביטול חינם עד 24 שעות לפני, אחרי זה {{eur:380}}.<br>☎ +39 06 9761 5109<br>📍 Via Labicana 125 — כ־1.9 ק״מ מהמלון, כ־25 דקות הליכה."
-  },
-  {
-    "group": "food",
-    "title": "Orma Roma ⭐⭐",
-    "bookUrl": "https://ormaroma.plateform.app/welcome",
-    "subtitle": "שני כוכבים חדשים (2027), קולומביה פוגשת איטליה",
-    "icon": "fa-star",
-    "images": [],
-    "mapQuery": "Orma Roma Via Boncompagni 31",
-    "description": "אפשרות ב׳ לערב המישלן של שבת. השף Roy Caceres קיבל את הכוכב השני במדריך 2027.<br><br>⚠️ <strong>לתאם מראש:</strong> התפריטים מוגשים לכל השולחן ויש בהם פירות ים ובשר — לבקש במייל גרסת דגים וירקות.<br><br>🕐 ערב ג׳–ש׳ 19:30–22:00.<br>💰 {{eur:182}} / {{eur:222}} לאדם, בלי יין.<br>☎ +39 06 854 3182<br>📍 Via Boncompagni 31 — כ־15 דקות הליכה מהמלון."
+    "description": "ערב המישלן של שבת. כוכב מישלן 2027, בקומה העליונה של Palazzo Manfredi.<br><br>✅ <strong>מה מתאים לכם:</strong> תפריט טעימות צמחוני (חלבי), ואפשר גם להזמין מנות בודדות — דג עם קשקשים, מבושל.<br><br>🕐 ערב מ־19:30.<br>💰 צמחוני {{eur:190}} / דגים {{eur:230}} לאדם (מקורות לא רשמיים, קיץ 2026).<br>🎫 TheFork: ביטול חינם עד 24 שעות לפני, אחרי זה {{eur:380}}.<br>☎ +39 06 9761 5109<br>📍 Via Labicana 125 — כ־1.9 ק״מ מהמלון, כ־25 דקות הליכה."
   },
   {
     "group": "food",
@@ -881,7 +834,7 @@ const vaultData = [
     "icon": "fa-envelope",
     "images": [],
     "mapQuery": "Rome",
-    "description": "💡 <strong>מתי לשלוח:</strong> עם ההזמנה ל־Aroma או ל־Orma, ושוב כמה ימים לפני.<br><br><strong>🇬🇧 English:</strong><br>We are coming to Rome on a romantic trip and would love to dine with you. Dietary requirements for both of us: no pork, no shellfish or molluscs, no caviar and no eel. Fish with fins and scales is fine, but cooked, not raw. We would prefer no meat at all in the meal (vegetables and fish only). Could you adapt the tasting menu accordingly? Thank you!<br><br><strong>🇮🇹 Italiano:</strong><br>Veniamo a Roma per un viaggio romantico e saremmo felici di cenare da voi. Esigenze alimentari per entrambi: niente maiale, niente crostacei né molluschi, niente caviale né anguilla. Il pesce con pinne e squame va bene, ma cotto, non crudo. Preferiamo nessun tipo di carne (solo verdure e pesce). Potreste adattare il menù degustazione? Grazie!"
+    "description": "💡 <strong>מתי לשלוח:</strong> עם ההזמנה ל־Aroma, ושוב כמה ימים לפני.<br><br><strong>🇬🇧 English:</strong><br>We are coming to Rome on a romantic trip and would love to dine with you. Dietary requirements for both of us: no pork, no shellfish or molluscs, no caviar and no eel. Fish with fins and scales is fine, but cooked, not raw. We would prefer no meat at all in the meal (vegetables and fish only). Could you adapt the tasting menu accordingly? Thank you!<br><br><strong>🇮🇹 Italiano:</strong><br>Veniamo a Roma per un viaggio romantico e saremmo felici di cenare da voi. Esigenze alimentari per entrambi: niente maiale, niente crostacei né molluschi, niente caviale né anguilla. Il pesce con pinne e squame va bene, ma cotto, non crudo. Preferiamo nessun tipo di carne (solo verdure e pesce). Potreste adattare il menù degustazione? Grazie!"
   },
   {
     "group": "info",
@@ -964,8 +917,7 @@ const adminChecklistItems = [
   "לשאול את Circle6 אם אפשר להשאיר מזוודות לפני 14:00 ואם ארוחת בוקר כלולה בהזמנה",
   "סיור אוכל — Michal Milrad: לאשר ליום ה׳ 25.2 תאריך, שעה ונקודת מפגש (האתר לא מפרט), ולוודא איתה שמתאימה לבלי חזיר, בלי פירות ים, בלי בשר וחלב ובלי דג חי — באתר לא כתוב, רק בכתבה ב־Ynet",
   "Aroma: בהערות ההזמנה לשאול אילו מנות בתפריט הצמחוני חלביות, אם תפריט הדגים בלי פירות ים ובלי דג נא, ולאשר מחיר לפברואר (עד עכשיו רק ממקורות לא רשמיים)",
-  "Orma Roma: לאשר שיכולים להכין לכם תפריט דגים וירקות לכל השולחן; לברר קוד לבוש",
-  "Aroma ו־Orma: לברר אם יש סגירת חורף בפברואר 2027. ביטול Aroma: חינם עד 24 שעות לפני ואז €380; Orma: מדיניות ביטול לא מצאתי",
+  "Aroma: לברר אם יש סגירת חורף בפברואר 2027. ביטול: חינם עד 24 שעות לפני ואז €380",
   "Galleria Borghese: לא מצאתי מתי נפתחת מכירת הכרטיסים — לבדוק באתר",
   "Piccolo Buco ו־Dar Filettaro: השעות ממקורות לא רשמיים — לבדוק; Dar Filettaro — לברר אם מקבלים הזמנות",
   "La Pesceria Barberini: המקורות סותרים לגבי השעות",
@@ -982,8 +934,7 @@ const reservationsData = [
     "color": "terracotta",
     "items": [
       { "text": "⭐ Aroma לשבת 27.2, 20:00 — להזמין דרך TheFork ולכתוב בהערות את נוסח התזונה (לשונית ״מידע״). ביטול חינם עד 24 שעות לפני, אחר כך €380 · +39 06 9761 5109", "link": "https://www.manfredihotels.com/en/aroma/" },
-      { "text": "⭐⭐ Orma Roma לשבת 27.2, 20:00 — לבדוק מקום ולשלוח במייל את נוסח הבקשה ל־info@ormaroma.it", "link": "https://ormaroma.plateform.app/welcome" },
-      { "text": "✅ אחרי שתי התשובות — להשאיר אחת ולבטל את השנייה (Aroma: חינם עד 24 שעות לפני), ולבחור את האפשרות באפליקציה ביום שבת", "link": null },
+      { "text": "✅ Aroma: השולחן נשמר; אישור סופי יומיים לפני (כ־25.2) עם החזקה של €380 על הכרטיס. לוודא שיש מסגרת פנויה ושמקבלים Diners; ביטול חינם עד 24 שעות לפני", "link": null },
       { "text": "🍷 סיור אוכל בעברית — Michal Milrad, יום ה׳ 25.2, כ־14:30 (לתאם) · {{eur:95}} לאדם עד סוף 2026, {{eur:110}} מינואר · ביקורת ממליצה 3 חודשים מראש · chefmichalmilrad@gmail.com · וואטסאפ +393665329729", "link": "https://eatingtheworld.org/single-expirience/%d7%a1%d7%99%d7%95%d7%a8%d7%99%d7%9d-%d7%a7%d7%95%d7%9c%d7%99%d7%a0%d7%a8%d7%99%d7%99%d7%9d/" },
     ]
   },
@@ -1036,7 +987,7 @@ const reservationsData = [
 /* ================================================================ */
 /*  LOGIC                                                            */
 /* ================================================================ */
-const APP_VERSION = "2026-11-30.1";
+const APP_VERSION = "2026-11-30.2";
 const TRIP_START = "2027-02-25";          // first day of tripData; each following day is +1
 const FORECAST_HORIZON_DAYS = 15;         // Open-Meteo forecasts reach about 16 days ahead
 
